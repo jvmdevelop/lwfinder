@@ -1,6 +1,5 @@
-# lwfinder
-
-<p align="center">
+<h1 align="center">lwfinder</h1>
+<p align="center" >
   <img alt="Shell" src="https://img.shields.io/badge/Shell-121011?logo=gnu-bash&logoColor=white">
   <img alt="Status" src="https://img.shields.io/badge/status-beta-yellow">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
